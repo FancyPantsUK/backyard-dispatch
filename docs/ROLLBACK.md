@@ -14,6 +14,15 @@
 
 The tagged commit was rebuilt from a clean checkout and its pre-rendered pages match the live production pages byte for byte (see the recovery record in the station's audit folder, `audits/2026-11-27/backyard-dispatch-refinement/`).
 
+## Deployment history
+
+| Date (UTC) | Commit | Vercel deployment | Note |
+|---|---|---|---|
+| 27 Nov 2026 15:14 | `ed3f153` (app = `799dd92`) | `dpl_3cWDbwuQUFJmEugrLuzwUUVMB876` | v1 baseline — the recovery point |
+| 27 Nov 2026 18:11 | `ac55ddc` | `dpl_7Aoxfu8JXQUoUBCZfXt5MRZoWBmC` | editorial & design refinement (owner-accepted) |
+
+Rolling back to v1 means Option A with `dpl_3cWDbwuQUFJmEugrLuzwUUVMB876`; rolling back to the refinement means the same command with `dpl_7Aoxfu8JXQUoUBCZfXt5MRZoWBmC`.
+
 ## Option A — instant rollback on Vercel (no rebuild)
 
 Points the production alias back at the recorded deployment. Takes seconds, changes nothing in Git.
