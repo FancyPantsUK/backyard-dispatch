@@ -1,1 +1,192 @@
-{}
+{
+ "Q-001-01": {
+  "programme": "talk-004",
+  "t": 1601,
+  "status": "verified",
+  "line": "P2-034C",
+  "timeline_start": 1616.532,
+  "caption_onset": 1616.62,
+  "verified": "whisper.cpp transcript of the published upload at t matches the quoted words (27 Nov 2026)",
+  "note": "Passage starts with Wade's grandad story (P2-034A, 1601.75 s); the punchline 'Terrible bull. Lovely drink.' is at 1616.5 s. Talk 005 restatement (P2-047) not linked separately."
+ },
+ "Q-001-02": {
+  "programme": "talk-005",
+  "t": 1838,
+  "status": "verified",
+  "line": "P2-045",
+  "timeline_start": 1839.592,
+  "caption_onset": 1839.54,
+  "verified": "whisper.cpp transcript of the published upload at t matches the quoted words (27 Nov 2026)",
+  "note": null
+ },
+ "Q-001-03": {
+  "programme": "talk-004",
+  "t": 1506,
+  "status": "verified",
+  "line": "P2-026",
+  "timeline_start": 1507.244,
+  "caption_onset": 1507.26,
+  "verified": "whisper.cpp transcript of the published upload at t matches the quoted words (27 Nov 2026)",
+  "note": null
+ },
+ "Q-001-04": {
+  "programme": "talk-005",
+  "t": 344,
+  "status": "verified",
+  "line": "P1-019",
+  "timeline_start": 345.396,
+  "caption_onset": 345.06,
+  "verified": "whisper.cpp transcript of the published upload at t matches the quoted words (27 Nov 2026)",
+  "note": null
+ },
+ "Q-001-05": {
+  "programme": "aishow-003",
+  "t": 1264,
+  "status": "verified",
+  "line": "P5-10",
+  "timeline_start": 1265.144,
+  "caption_onset": 1265.42,
+  "verified": "whisper.cpp transcript of the published upload at t matches the quoted words (27 Nov 2026)",
+  "note": null
+ },
+ "Q-001-06": {
+  "programme": "talk-005",
+  "t": 688,
+  "status": "verified",
+  "line": "P1-046",
+  "timeline_start": 689.348,
+  "caption_onset": 689.4,
+  "verified": "whisper.cpp transcript of the published upload at t matches the quoted words (27 Nov 2026)",
+  "note": null
+ },
+ "Q-001-08": {
+  "programme": "talk-004",
+  "t": 1934,
+  "status": "verified",
+  "line": "P2-054",
+  "timeline_start": 1934.542,
+  "caption_onset": 1934.72,
+  "verified": "whisper.cpp transcript of the published upload at t matches the quoted words (27 Nov 2026)",
+  "note": null
+ },
+ "Q-001-09": {
+  "programme": "talk-005",
+  "t": 818,
+  "status": "verified",
+  "line": "P1-056",
+  "timeline_start": 818.736,
+  "caption_onset": 818.86,
+  "verified": "whisper.cpp transcript of the published upload at t matches the quoted words (27 Nov 2026)",
+  "note": "Three lines (P1-056, P1-057, P1-093); linked to the first."
+ },
+ "SB-001-02": {
+  "programme": "talk-005",
+  "t": 784,
+  "status": "verified",
+  "line": "P1-054",
+  "timeline_start": 785.4,
+  "caption_onset": 785.4,
+  "verified": "whisper.cpp transcript of the published upload at t matches the quoted words (27 Nov 2026)",
+  "note": "Passage begins with Moneypenny reading Musalem's call (P1-054); Fernando/Paco/Wade follow at 818–827 s and 1153 s."
+ },
+ "SB-001-03": {
+  "programme": "talk-005",
+  "t": 1921,
+  "status": "verified",
+  "line": "P2-053",
+  "timeline_start": 1922.516,
+  "caption_onset": 1922.46,
+  "verified": "whisper.cpp transcript of the published upload at t matches the quoted words (27 Nov 2026)",
+  "note": "The ten-year line is relayed by Moneypenny (P2-053), following Alice relaying Raoul (P2-051/052)."
+ },
+ "SB-001-07": {
+  "programme": "cobras-001",
+  "t": 1066,
+  "status": "verified",
+  "line": "SLO4-098",
+  "timeline_start": 1067.128,
+  "caption_onset": 1067.32,
+  "verified": "whisper.cpp transcript of the published upload at t matches the quoted words (27 Nov 2026)",
+  "note": "First statement of the 27.87 line (SLO4-098); restated at 2687 s."
+ },
+ "SB-001-08": {
+  "programme": "aishow-002",
+  "t": 350,
+  "status": "verified",
+  "line": "P1-17",
+  "timeline_start": 350.998,
+  "caption_onset": 351.01,
+  "verified": "whisper.cpp transcript of the published upload at t matches the quoted words (27 Nov 2026)",
+  "note": "Micron $1,500 call as reported on The AI Show 002 (P1-17); the leverage thesis is in EP 001 from 78 s (AIS1-007)."
+ },
+ "SB-001-09": {
+  "programme": "aishow-003",
+  "t": 1117,
+  "status": "verified",
+  "line": "P5-03",
+  "timeline_start": 1118.435,
+  "caption_onset": 1118.54,
+  "verified": "whisper.cpp transcript of the published upload at t matches the quoted words (27 Nov 2026)",
+  "note": null
+ },
+ "SB-001-10": {
+  "programme": "talk-005",
+  "t": 1838,
+  "status": "verified",
+  "line": "P2-045",
+  "timeline_start": 1839.592,
+  "caption_onset": 1839.54,
+  "verified": "whisper.cpp transcript of the published upload at t matches the quoted words (27 Nov 2026)",
+  "note": null
+ },
+ "Q-001-07": {
+  "programme": "cobras-2026-11-20",
+  "status": "unavailable",
+  "note": "5COBRAS 20 Nov is members-only on demand; no public copy is linked."
+ },
+ "Q-001-10": {
+  "programme": "cobras-2026-11-20",
+  "status": "unavailable",
+  "note": "Members-only on demand."
+ },
+ "Q-001-11": {
+  "programme": "rants-003",
+  "status": "unavailable",
+  "note": "Backyard Rants 003 is on the station only."
+ },
+ "SB-001-01": {
+  "programme": "talk-001",
+  "status": "unavailable",
+  "note": "Backyard Talk 001 has no listed public release in the Dispatch programme list."
+ },
+ "SB-001-04": {
+  "programme": "cobras-2026-11-20",
+  "status": "unavailable",
+  "note": "Members-only on demand."
+ },
+ "SB-001-05": {
+  "programme": "cobras-2026-11-20",
+  "status": "unavailable",
+  "note": "Members-only on demand."
+ },
+ "SB-001-06": {
+  "programme": "cobras-2026-11-20",
+  "status": "unavailable",
+  "note": "Members-only on demand."
+ },
+ "SB-001-11": {
+  "programme": "rants-003",
+  "status": "unavailable",
+  "note": "Station only."
+ },
+ "SB-001-12": {
+  "programme": "rants-003",
+  "status": "unavailable",
+  "note": "Station only."
+ },
+ "SB-001-13": {
+  "programme": "rants-003",
+  "status": "unavailable",
+  "note": "Station only."
+ }
+}
