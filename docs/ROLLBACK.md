@@ -20,7 +20,8 @@ The tagged commit was rebuilt from a clean checkout and its pre-rendered pages m
 |---|---|---|---|
 | 27 Nov 2026 15:14 | `ed3f153` (app = `799dd92`) | `dpl_3cWDbwuQUFJmEugrLuzwUUVMB876` | v1 baseline — the recovery point |
 | 27 Nov 2026 18:11 | `ac55ddc` | `dpl_7Aoxfu8JXQUoUBCZfXt5MRZoWBmC` | editorial & design refinement (owner-accepted) |
-| 27 Nov 2026 18:20 | `f4c7f56` | `dpl_2YVitzDCDGuea97kTN6hY1DDeMxA` | phone-width overflow fix (current production) |
+| 27 Nov 2026 18:20 | `f4c7f56` | `dpl_2YVitzDCDGuea97kTN6hY1DDeMxA` | phone-width overflow fix |
+| 27 Nov 2026 18:52 | `1a0b545` | `dpl_EGkp2o8yQ1mgGaykXmWTk8XEHUiT` | Hear it: verified timestamped deep links + SB-001-03 attribution (owner-approved; current production) |
 
 Rolling back to v1 means Option A with `dpl_3cWDbwuQUFJmEugrLuzwUUVMB876`; rolling back to the refinement means the same command with `dpl_7Aoxfu8JXQUoUBCZfXt5MRZoWBmC`.
 
