@@ -328,3 +328,6 @@ img.mark{object-fit:cover}
   .t-meta,.c-meta{grid-template-columns:1fr}
   .wrap{overflow-x:clip}
 }
+
+.hear.episode{color:var(--text-dim)}
+.hear.episode:hover{color:var(--paper)}

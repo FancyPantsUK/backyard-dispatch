@@ -40,6 +40,17 @@ type MdxModule = { default: ComponentType<any>; frontmatter?: Record<string, unk
 const metaModules = import.meta.glob("../../content/editions/*/edition.json", { eager: true }) as Record<string, { default: EditionMeta }>;
 const mdxModules = import.meta.glob("../../content/editions/*/*.mdx", { eager: true }) as Record<string, MdxModule>;
 const rawModules = import.meta.glob("../../content/editions/*/*.mdx", { eager: true, query: "?raw", import: "default" }) as Record<string, string>;
+const hearModules = import.meta.glob("../../content/editions/*/hear.json", { eager: true }) as Record<string, { default: Record<string, import("~/lib/programmes").HearMark> }>;
+
+/** Verified "Hear it" marks for an edition (claim id or quote id → programme + timestamp). */
+export function hearMarks(editionNumber: string): Record<string, import("~/lib/programmes").HearMark> {
+  const key = Object.keys(hearModules).find((k) => editionNumberFromPath(k) === editionNumber);
+  return key ? hearModules[key].default : {};
+}
+export function hearMark(id: string): import("~/lib/programmes").HearMark | undefined {
+  for (const m of Object.values(hearModules)) { if (m.default[id]) return m.default[id]; }
+  return undefined;
+}
 
 function editionNumberFromPath(p: string): string {
   const m = p.match(/editions\/([^/]+)\//);

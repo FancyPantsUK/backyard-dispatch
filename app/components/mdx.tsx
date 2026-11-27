@@ -15,7 +15,8 @@
  */
 import type { ReactNode } from "react";
 import { castFor } from "~/lib/cast";
-import { programme } from "~/lib/programmes";
+import { programme, youtubeAt, mmss } from "~/lib/programmes";
+import { hearMark } from "~/lib/content";
 
 /* ---------- character marks ---------- */
 export function Mark({ who, size = "m" }: { who: string; size?: "s" | "m" | "l" }) {
@@ -34,21 +35,32 @@ export function Byline({ who, note }: { who: string; note?: string }) {
 }
 
 /* ---------- programme links ---------- */
-export function Hear({ k, label, short }: { k: string; label?: string; short?: boolean }) {
-  const p = programme(k);
+/**
+ * "Hear it" link. `k` is a programme key; `id` (optional) looks up a verified timestamp in the edition's hear.json.
+ * With a verified timestamp the link reads "Hear it · 12:35" and opens the published video at that second (YouTube `t=`).
+ * Without one it is a plain episode link, labelled as such. Members-only / station-only material never links.
+ */
+export function Hear({ k, id, label, short }: { k: string; id?: string; label?: string; short?: boolean }) {
+  const mark = id ? hearMark(id) : undefined;
+  const p = programme(mark?.programme ?? k);
   if (!p) return null;
-  if (p.url) return <a className="hear" href={p.url} rel="noopener" target="_blank">{label ?? `Hear it · ${p.show} ${p.episode}`} ↗</a>;
+  if (p.url) {
+    if (mark?.status === "verified" && mark.t !== undefined) {
+      return <a className="hear" href={youtubeAt(p.url, mark.t)} rel="noopener" target="_blank" title={`${p.show} ${p.episode}, from ${mmss(mark.t)}`}>{short ? "Hear it" : `Hear it · ${p.show} ${p.episode}`} · {mmss(mark.t)} ↗</a>;
+    }
+    return <a className="hear episode" href={p.url} rel="noopener" target="_blank" title={`${p.show} ${p.episode}, from the start (exact moment not yet verified)`}>{label ?? (short ? "Episode" : `${p.show} ${p.episode}`)} · from the start ↗</a>;
+  }
   const access = p.access === "members" ? "members on demand" : "on the station";
   return <span className="hear muted">{short ? access : `${p.show} ${p.episode} · ${access}`}</span>;
 }
 
 /* ---------- quotes ---------- */
-export function Verified({ who, where, hear, children }: { who: string; where?: string; hear?: string; src?: string; children: ReactNode }) {
+export function Verified({ who, where, hear, id, children }: { who: string; where?: string; hear?: string; id?: string; src?: string; children: ReactNode }) {
   return (
     <figure className="verified">
       <figcaption className="who"><Mark who={who.split(/[,·]/)[0]} size="s" /><span>{who}{where ? <i>{where}</i> : null}</span></figcaption>
       <blockquote>{children}</blockquote>
-      <div className="vfoot"><span className="stamp">Matched to the recording</span>{hear ? <Hear k={hear} /> : null}</div>
+      <div className="vfoot"><span className="stamp">Matched to the recording</span>{hear ? <Hear k={hear} id={id} /> : null}</div>
     </figure>
   );
 }
@@ -69,7 +81,7 @@ export function Pull({ by, children }: { by?: string; children: ReactNode }) {
 
 /* ---------- Thesis Tracker ---------- */
 type StatusKind = "open" | "supported" | "challenged" | "mixed";
-export function Thesis({ who, claim, said, when, where, horizon, status, statusKind = "open", hear, red, children }: { who: string; claim: string; said?: string; when: string; where: string; horizon: string; status: string; statusKind?: StatusKind; hear?: string; red?: boolean; children: ReactNode }) {
+export function Thesis({ who, claim, said, when, where, horizon, status, statusKind = "open", hear, id, red, children }: { who: string; claim: string; said?: string; when: string; where: string; horizon: string; status: string; statusKind?: StatusKind; hear?: string; id?: string; red?: boolean; children: ReactNode }) {
   return (
     <article className={`thesis${red ? " red" : ""}`}>
       <header className="t-head">
@@ -80,7 +92,7 @@ export function Thesis({ who, claim, said, when, where, horizon, status, statusK
           <div><dt>Horizon</dt><dd>{horizon}</dd></div>
           <div><dt>Status</dt><dd><span className={`verdict ${statusKind}`}>{status}</span></dd></div>
         </dl>
-        {hear ? <div className="t-hear"><Hear k={hear} /></div> : null}
+        {hear ? <div className="t-hear"><Hear k={hear} id={id} /></div> : null}
       </header>
       <div className="t-body">{children}</div>
     </article>
@@ -116,7 +128,7 @@ export function Call({ id, who, what, where, when, horizon, kind, status, pill =
         <p className="c-what">{what}</p>
       </header>
       <dl className="c-meta">
-        <div><dt>Source</dt><dd>{where}{hear ? <> · <Hear k={hear} label="hear it" short /></> : null}</dd></div>
+        <div><dt>Source</dt><dd>{where}{hear ? <> · <Hear k={hear} id={id} short /></> : null}</dd></div>
         <div><dt>Date</dt><dd>{when}</dd></div>
         <div><dt>Horizon</dt><dd>{horizon}</dd></div>
         <div><dt>Status</dt><dd><span className={`pill ${pill}`}>{status}</span></dd></div>

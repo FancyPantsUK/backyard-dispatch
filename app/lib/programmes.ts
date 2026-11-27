@@ -35,3 +35,19 @@ export const SONGS = [
 export function programme(key: string): Programme | undefined {
   return PROGRAMMES.find((p) => p.key === key);
 }
+
+/** A verified deep link: the published video opened at the second the passage begins. */
+export type HearMark = { programme: string; t?: number; status: "verified" | "episode-only" | "unavailable"; note?: string; ref?: string };
+
+export function youtubeAt(url: string, t?: number): string {
+  if (!t || t <= 0) return url;
+  const u = new URL(url);
+  u.searchParams.set("t", `${Math.floor(t)}s`);
+  return u.toString();
+}
+
+export function mmss(t: number): string {
+  const s = Math.floor(t);
+  const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+  return h ? `${h}:${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}` : `${m}:${String(sec).padStart(2, "0")}`;
+}
