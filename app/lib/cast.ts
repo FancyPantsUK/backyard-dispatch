@@ -1,7 +1,7 @@
 /**
- * The Backyard cast as the paper presents them. No approved portrait artwork exists yet (checked 27 Nov 2026:
- * branding/final holds show and station art only), so each character has a typographic mark: initials on a
- * brand-coloured tile. When portraits are approved, add `portrait: "/cast/<file>"` and the components pick it up.
+ * The Backyard cast as the paper presents them. Portraits exist only for Paco and Fernando (crops of the owner-approved
+ * Backyard Studio 2 composition, see docs/PROVENANCE.md); everyone else has a typographic mark: initials on a
+ * brand-coloured tile. When more portraits are approved, add `portrait: "/cast/<file>"` and the components pick it up.
  */
 export type Cast = { name: string; role: string; seat: string; initials: string; tone: "red" | "paper" | "ink"; portrait?: string; aliases?: string[] };
 
@@ -9,8 +9,8 @@ export const CAST: Cast[] = [
   { name: "Deacon \"Low Beam\" Moss", role: "Editor", seat: "The editor's chair", initials: "D", tone: "red", aliases: ["Deacon", "Deacon's note"] },
   { name: "Moneypenny", role: "Facts and the record", seat: "On the record", initials: "M", tone: "paper" },
   { name: "Jerry B", role: "The trader's seat", seat: "The trader's seat", initials: "JB", tone: "ink" },
-  { name: "Paco", role: "The plumbing", seat: "The plumbing", initials: "P", tone: "ink" },
-  { name: "Fernando", role: "High Society · the Shopping List", seat: "High Society", initials: "F", tone: "ink" },
+  { name: "Paco", role: "The plumbing", seat: "The plumbing", initials: "P", tone: "ink", portrait: "/cast/paco.webp" },
+  { name: "Fernando", role: "High Society · the Shopping List", seat: "High Society", initials: "F", tone: "ink", portrait: "/cast/fernando.webp" },
   { name: "Valentina", role: "High Society · the Shopping List", seat: "High Society", initials: "V", tone: "ink" },
   { name: "Alice", role: "Backyard Talk", seat: "Backyard Talk", initials: "A", tone: "ink" },
   { name: "Wade", role: "Backyard Talk", seat: "Backyard Talk", initials: "W", tone: "ink" },
