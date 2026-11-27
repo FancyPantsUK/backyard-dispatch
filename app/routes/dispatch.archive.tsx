@@ -5,7 +5,7 @@ import { getEditions, searchIndex } from "~/lib/content";
 import { pageMeta } from "~/lib/meta";
 
 export function meta(_: Route.MetaArgs) {
-  return pageMeta({ title: "Archive & search · The Backyard Dispatch", description: "Every edition of The Backyard Dispatch, searchable by section, character and subject.", path: "/dispatch/archive" });
+  return pageMeta({ title: "The Archive | The Backyard Dispatch", description: "Every edition of The Backyard Dispatch: the front page, the Thesis Tracker, the Scoreboard, the Rant Wall and more, searchable by subject, character or phrase.", path: "/dispatch/archive" });
 }
 
 function highlight(text: string, q: string) {
@@ -37,7 +37,7 @@ export default function Archive() {
         <div className="story-grid">
           {editions.map((e) => (
             <Link key={e.number} className="story-card" to={`/dispatch/${e.number}`}>
-              <div className="k">No. {e.number} · {e.dateLabel}{e.status === "draft" ? " · draft" : ""}</div>
+              <div className="k">No. {e.number} · {e.dateLabel}{e.status === "draft" ? " · draft edition" : ""}</div>
               <h3>{e.title}</h3>
               <p>{e.standfirst}</p>
             </Link>

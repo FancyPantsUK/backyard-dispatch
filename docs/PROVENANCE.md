@@ -37,3 +37,6 @@ Everything below was recovered read-only from the owner's existing work on 27 No
 ## Other Backyard React Three Fiber work consulted (not copied)
 - `backyard-studio-2`, `backyard-control`, `backyard-studio-2-polaroids`: React 19 + R3F 9.7 + drei 10.7 + three 0.186 + Vite 8 — the stack this repository matches; their tiered loading (critical / secondary / deferred) and `WorldErrorBoundary` informed the lazy-loading approach here.
 - `raoul-supercycle-visual-prototype` (particles/background GLSL, three 0.170), `RV-Investor` and `MIT-DeCoded` (R3F 9.6) hold other shader work but no globe.
+
+## Texture derivatives (27 Nov 2026, editorial refinement)
+The three original 4096×2048 textures in `public/earth/` are kept byte-identical (sha256 above). The globe and the still fallback now load `public/earth/2k/*.jpg`: 2048×1024 LANCZOS downsamples re-encoded as progressive JPEG (day q82 ≈210 KB, night q82 ≈111 KB, specularClouds q80 ≈518 KB, from 473 KB / 267 KB / 1.69 MB). On a hero globe of a few hundred CSS pixels the difference is not visible; the load falls from ~2.4 MB to ~0.84 MB. To go back to full quality, change the three paths in `app/globe/Earth.tsx` and `GlobeFallback.tsx` from `/earth/2k/` to `/earth/`.

@@ -21,7 +21,7 @@ export type EarthProps = {
 };
 
 export function Earth({ dayColor = "#00aaff", twilightColor = "#ff6600", rotationSpeed, children, groupRef }: EarthProps) {
-  const [day, night, specularClouds] = useLoader(THREE.TextureLoader, ["/earth/day.jpg", "/earth/night.jpg", "/earth/specularClouds.jpg"]);
+  const [day, night, specularClouds] = useLoader(THREE.TextureLoader, ["/earth/2k/day.jpg", "/earth/2k/night.jpg", "/earth/2k/specularClouds.jpg"]);
 
   useMemo(() => {
     day.colorSpace = THREE.SRGBColorSpace; day.anisotropy = 8;

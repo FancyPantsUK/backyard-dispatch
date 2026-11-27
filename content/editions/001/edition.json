@@ -8,78 +8,281 @@
   "heroImage": "/brand/mwtm_square.png",
   "ogImage": "/brand/og-card.jpg",
   "numbers": [
-    { "label": "UK CPI, year to Oct", "value": "3.6% (Sept 3.5%)", "source": "ONS, 18 Nov" },
-    { "label": "Diesel", "value": "199.5p/l, record", "source": "ONS, 18 Nov" },
-    { "label": "Chocolate", "value": "−2.9% y/y, first fall since 2021", "source": "ONS, 18 Nov" },
-    { "label": "Bank Rate", "value": "4.00%, 8–1", "source": "Bank of England, 5 Nov" },
-    { "label": "Energy price cap from 1 Jan", "value": "£2,166, +26%", "source": "Ofgem, 25 Nov" },
-    { "label": "Fresh turkey", "value": "−5.4% y/y", "source": "The Grocer, 11 Nov" },
-    { "label": "FTSE 100", "value": "10,680", "source": "close 27 Nov" },
-    { "label": "Sterling", "value": "$1.312", "source": "27 Nov" },
-    { "label": "UK 10-year gilt", "value": "5.15%", "source": "close 26 Nov" },
-    { "label": "Brent crude", "value": "$96", "source": "26 Nov" },
-    { "label": "Bitcoin", "value": "$61,400", "source": "27 Nov, 13:00 GMT" },
-    { "label": "Nasdaq 100", "value": "26,047", "source": "close 25 Nov" }
+    {
+      "label": "UK CPI, year to Oct",
+      "value": "3.6% (Sept 3.5%)",
+      "source": "ONS, 18 Nov"
+    },
+    {
+      "label": "Diesel",
+      "value": "199.5p/l, record",
+      "source": "ONS, 18 Nov"
+    },
+    {
+      "label": "Chocolate",
+      "value": "−2.9% y/y, first fall since 2021",
+      "source": "ONS, 18 Nov"
+    },
+    {
+      "label": "Bank Rate",
+      "value": "4.00%, 8–1",
+      "source": "Bank of England, 5 Nov"
+    },
+    {
+      "label": "Energy price cap from 1 Jan",
+      "value": "£2,166, +26%",
+      "source": "Ofgem, 25 Nov"
+    },
+    {
+      "label": "Fresh turkey",
+      "value": "−5.4% y/y",
+      "source": "The Grocer, 11 Nov"
+    },
+    {
+      "label": "FTSE 100",
+      "value": "10,680",
+      "source": "close 27 Nov"
+    },
+    {
+      "label": "Sterling",
+      "value": "$1.312",
+      "source": "27 Nov"
+    },
+    {
+      "label": "UK 10-year gilt",
+      "value": "5.15%",
+      "source": "close 26 Nov"
+    },
+    {
+      "label": "Brent crude",
+      "value": "$96",
+      "source": "26 Nov"
+    },
+    {
+      "label": "Bitcoin",
+      "value": "$61,400",
+      "source": "27 Nov, 13:00 GMT"
+    },
+    {
+      "label": "Nasdaq 100",
+      "value": "26,047",
+      "source": "close 25 Nov"
+    }
   ],
   "hotspots": [
-    { "id": "britain", "label": "Britain", "lat": 53.5, "lng": -2.4, "section": "front-page", "weight": 1.6, "colour": "#da181d",
+    {
+      "id": "britain",
+      "label": "Britain",
+      "lat": 53.5,
+      "lng": -2.4,
+      "section": "front-page",
+      "weight": 1.6,
+      "colour": "#da181d",
       "headline": "The turkey got cheaper. Everything around it didn't.",
-      "summary": "Chocolate down 2.9%, turkey down 5.4%, the energy cap up 26% from January, diesel at a record, Bank Rate 4%. The Rant Wall did these sums three weeks early." },
-    { "id": "london", "label": "London", "lat": 51.5, "lng": -0.12, "section": "britain-lost-the-plot", "weight": 1.0, "colour": "#da181d",
+      "summary": "Chocolate down 2.9%, turkey down 5.4%, the energy cap up 26% from January, diesel at a record, Bank Rate 4%. The Rant Wall did these sums three weeks early."
+    },
+    {
+      "id": "london",
+      "label": "London",
+      "lat": 51.5,
+      "lng": -0.12,
+      "section": "britain-lost-the-plot",
+      "weight": 1.0,
+      "colour": "#da181d",
       "headline": "A strike against being offered a four-day week",
-      "summary": "Tube drivers out Thursday to Friday, the Elizabeth line shut for the weekend, a water discount nobody's heard of, and Windsor's crowns swapped for banners." },
-    { "id": "washington", "label": "Washington", "lat": 38.9, "lng": -77.04, "section": "thesis-tracker", "weight": 1.3, "colour": "#ffffff",
+      "summary": "Tube drivers out Thursday to Friday, the Elizabeth line shut for the weekend, a water discount nobody's heard of, and Windsor's crowns swapped for banners."
+    },
+    {
+      "id": "washington",
+      "label": "Washington",
+      "lat": 38.9,
+      "lng": -77.04,
+      "section": "thesis-tracker",
+      "weight": 1.3,
+      "colour": "#ffffff",
       "headline": "Three men, one dollar, and about ten days to go",
-      "summary": "Raoul Pal, Andreas Steno Larsen and Jamie Coutts all hinge on the dollar turning. The Fed decides on 9 December; US inflation lands on the tenth." },
-    { "id": "santa-clara", "label": "Santa Clara", "lat": 37.35, "lng": -121.95, "section": "scoreboard", "weight": 1.0, "colour": "#ffffff",
+      "summary": "Raoul Pal, Andreas Steno Larsen and Jamie Coutts all hinge on the dollar turning. The Fed decides on 9 December; US inflation lands on the tenth."
+    },
+    {
+      "id": "santa-clara",
+      "label": "Santa Clara",
+      "lat": 37.35,
+      "lng": -121.95,
+      "section": "scoreboard",
+      "weight": 1.0,
+      "colour": "#ffffff",
       "headline": "Nvidia lost its founder, then had its best quarter",
-      "summary": "Revenue $115.8bn, shares down on the news, and the chip fund under Jessica's $445 line. Which jaw moves?" },
-    { "id": "new-york", "label": "New York", "lat": 40.71, "lng": -74.0, "section": "who-said-what", "weight": 1.0, "colour": "#ffffff",
+      "summary": "Revenue $115.8bn, shares down on the news, and the chip fund under Jessica's $445 line. Which jaw moves?"
+    },
+    {
+      "id": "new-york",
+      "label": "New York",
+      "lat": 40.71,
+      "lng": -74.0,
+      "section": "who-said-what",
+      "weight": 1.0,
+      "colour": "#ffffff",
       "headline": "\"That's not a currency, that's a teenager.\"",
-      "summary": "Everything that should have pushed the dollar down pushed it up. Jerry B's dollar story wearing an oil costume, and the Musalem three." },
-    { "id": "chicago", "label": "Chicago", "lat": 41.88, "lng": -87.62, "section": "across-the-fence", "weight": 0.8, "colour": "#d8d5d4",
+      "summary": "Everything that should have pushed the dollar down pushed it up. Jerry B's dollar story wearing an oil costume, and the Musalem three."
+    },
+    {
+      "id": "chicago",
+      "label": "Chicago",
+      "lat": 41.88,
+      "lng": -87.62,
+      "section": "across-the-fence",
+      "weight": 0.8,
+      "colour": "#d8d5d4",
       "headline": "250 people, a 110-ton sculpture, seven inches",
-      "summary": "Aunt Sally's world in brief: an America with no annual inflation rate, two turkeys going opposite ways, and a man who is not inside a statue." },
-    { "id": "lima", "label": "Lima", "lat": -12.05, "lng": -77.04, "section": "across-the-fence", "weight": 0.8, "colour": "#d8d5d4",
+      "summary": "Aunt Sally's world in brief: an America with no annual inflation rate, two turkeys going opposite ways, and a man who is not inside a statue."
+    },
+    {
+      "id": "lima",
+      "label": "Lima",
+      "lat": -12.05,
+      "lng": -77.04,
+      "section": "across-the-fence",
+      "weight": 0.8,
+      "colour": "#d8d5d4",
       "headline": "12,796 tarantulas in socks",
-      "summary": "The only number this fortnight that quadrupled after audit without anyone blaming the Middle East." },
-    { "id": "brussels", "label": "Brussels", "lat": 50.85, "lng": 4.35, "section": "across-the-fence", "weight": 0.8, "colour": "#d8d5d4",
+      "summary": "The only number this fortnight that quadrupled after audit without anyone blaming the Middle East."
+    },
+    {
+      "id": "brussels",
+      "label": "Brussels",
+      "lat": 50.85,
+      "lng": 4.35,
+      "section": "across-the-fence",
+      "weight": 0.8,
+      "colour": "#d8d5d4",
       "headline": "Half a billion euros for discussing the price of smelling nice",
-      "summary": "Three fragrance makers fined €471.9m for a cartel; Britain's competition authority added £85m." },
-    { "id": "tokyo", "label": "Tokyo", "lat": 35.68, "lng": 139.69, "section": "across-the-fence", "weight": 0.7, "colour": "#d8d5d4",
+      "summary": "Three fragrance makers fined €471.9m for a cartel; Britain's competition authority added £85m."
+    },
+    {
+      "id": "tokyo",
+      "label": "Tokyo",
+      "lat": 35.68,
+      "lng": 139.69,
+      "section": "across-the-fence",
+      "weight": 0.7,
+      "colour": "#d8d5d4",
       "headline": "A judge, 60,000 casino bets, some from the bench",
-      "summary": "Japan impeached him. Elsewhere: New Zealand counted and nobody won; LIV Golf filed to liquidate." },
-    { "id": "wellington", "label": "Wellington", "lat": -41.29, "lng": 174.78, "section": "across-the-fence", "weight": 0.7, "colour": "#d8d5d4",
+      "summary": "Japan impeached him. Elsewhere: New Zealand counted and nobody won; LIV Golf filed to liquidate."
+    },
+    {
+      "id": "wellington",
+      "label": "Wellington",
+      "lat": -41.29,
+      "lng": 174.78,
+      "section": "across-the-fence",
+      "weight": 0.7,
+      "colour": "#d8d5d4",
       "headline": "Three weeks after voting, nobody won",
-      "summary": "65 seats for the governing bloc, one short of a majority, and a seven-seat party deciding." },
-    { "id": "backyard", "label": "The Backyard", "lat": 55.86, "lng": -4.25, "section": "back-at-the-backyard", "weight": 1.0, "colour": "#da181d",
+      "summary": "65 seats for the governing bloc, one short of a majority, and a seven-seat party deciding."
+    },
+    {
+      "id": "backyard",
+      "label": "The Backyard",
+      "lat": 55.86,
+      "lng": -4.25,
+      "section": "back-at-the-backyard",
+      "weight": 1.0,
+      "colour": "#da181d",
       "headline": "Rivalries, callbacks, and the state of the little book",
-      "summary": "Jerry B's third not-gloating statement, Paco's smallest letters, forty-one tins, and a pool debt at ninety quid in principle." }
+      "summary": "Jerry B's third not-gloating statement, Paco's smallest letters, forty-one tins, and a pool debt at ninety quid in principle."
+    }
   ],
   "sections": [
-    { "slug": "front-page", "letter": "A", "title": "The Backyard front page", "tag": "Christmas, by the numbers", "kicker": "Christmas, by the numbers", "byline": "By Deacon \"Low Beam\" Moss · Editor",
+    {
+      "slug": "front-page",
+      "letter": "A",
+      "title": "The Backyard front page",
+      "tag": "Christmas, by the numbers",
+      "kicker": "Christmas, by the numbers",
+      "byline": "By Deacon \"Low Beam\" Moss · Editor",
       "headline": "The turkey got cheaper. Everything around it didn't.",
-      "summary": "Three weeks ago, on Backyard Rants, five people who don't exist worked out what Christmas costs. This week the ONS, Ofgem and the Bank of England did the same sums with better stationery." },
-    { "slug": "who-said-what", "letter": "B", "title": "Who said what?", "tag": "Verified, dated, and in some cases regretted", "kicker": "Verified, dated, and in some cases regretted",
+      "summary": "Three weeks ago, on Backyard Rants, five people who don't exist worked out what Christmas costs. This week the ONS, Ofgem and the Bank of England did the same sums with better stationery.",
+      "writer": "Deacon \"Low Beam\" Moss",
+      "writerNote": "Editor"
+    },
+    {
+      "slug": "who-said-what",
+      "letter": "B",
+      "title": "Who said what?",
+      "tag": "Verified, dated, and in some cases regretted",
+      "kicker": "Verified, dated, and in some cases regretted",
       "headline": "\"Terrible bull. Lovely drink.\"",
-      "summary": "Memorable lines from the station's last month, every one checked against the recording. Four conversations that didn't know they were one story." },
-    { "slug": "thesis-tracker", "letter": "C", "title": "The thesis tracker", "tag": "Raoul Pal · Andreas Steno Larsen · Jamie Coutts", "kicker": "Raoul Pal · Andreas Steno Larsen · Jamie Coutts",
+      "summary": "Memorable lines from the station's last month, every one checked against the recording. Four conversations that didn't know they were one story.",
+      "writer": "Moneypenny",
+      "writerNote": "every line checked against the recording"
+    },
+    {
+      "slug": "thesis-tracker",
+      "letter": "C",
+      "title": "The thesis tracker",
+      "tag": "Raoul Pal · Andreas Steno Larsen · Jamie Coutts",
+      "kicker": "Raoul Pal · Andreas Steno Larsen · Jamie Coutts",
       "headline": "Three men, one dollar, and about ten days to go",
-      "summary": "What the macro thinkers actually said, where they said it, and what the tape has done since. Fairly. Nobody here is being graded before the bell." },
-    { "slug": "scoreboard", "letter": "D", "title": "The Backyard scoreboard", "tag": "Who called it, who didn't, who's still waiting", "kicker": "Who called it, who didn't, who's still waiting",
+      "summary": "What the macro thinkers actually said, where they said it, and what the tape has done since. Fairly. Nobody here is being graded before the bell.",
+      "writer": "Moneypenny",
+      "writerNote": "the record, kept fairly"
+    },
+    {
+      "slug": "scoreboard",
+      "letter": "D",
+      "title": "The Backyard scoreboard",
+      "tag": "Who called it, who didn't, who's still waiting",
+      "kicker": "Who called it, who didn't, who's still waiting",
       "headline": "Who called it, who didn't, who's still waiting",
-      "summary": "Propositions made on Backyard programmes, scored against what happened next. Research views and character banter, never mixed." },
-    { "slug": "britain-lost-the-plot", "letter": "E", "title": "Britain has lost the plot", "tag": "The Rant Wall reads the news", "kicker": "The Rant Wall reads the news",
+      "summary": "Propositions made on Backyard programmes, scored against what happened next. Research views and character banter, never mixed.",
+      "writer": "Moneypenny",
+      "writerNote": "scores on the horizon they set, not ours"
+    },
+    {
+      "slug": "britain-lost-the-plot",
+      "letter": "E",
+      "title": "Britain has lost the plot",
+      "tag": "The Rant Wall reads the news",
+      "kicker": "The Rant Wall reads the news",
       "headline": "A strike against being offered a four-day week, a water discount nobody's heard of, and a town that swapped its crowns for banners",
-      "summary": "Real stories, verified before anybody was allowed to be funny about them. The commentary is by Backyard characters and is clearly marked as such." },
-    { "slug": "across-the-fence", "letter": "F", "title": "Across the fence", "tag": "America and the rest of the world, in brief", "kicker": "America and the rest of the world, in brief", "byline": "By Aunt Sally, Backyard News Network",
+      "summary": "Real stories, verified before anybody was allowed to be funny about them. Then the Rant Wall has its say.",
+      "writer": "The Rant Wall",
+      "writerNote": "Shaz, Gav, Kev, Bev and Malcolm"
+    },
+    {
+      "slug": "across-the-fence",
+      "letter": "F",
+      "title": "Across the fence",
+      "tag": "America and the rest of the world, in brief",
+      "kicker": "America and the rest of the world, in brief",
+      "byline": "By Aunt Sally, Backyard News Network",
       "headline": "Nvidia lost its founder, then had its best quarter",
-      "summary": "America and the rest of the world, in brief. Facts only; the dry turn is at the end, where it belongs." },
-    { "slug": "back-at-the-backyard", "letter": "G", "title": "Meanwhile, back at the Backyard", "tag": "Rivalries, callbacks, and the state of the little book", "kicker": "Rivalries, callbacks, and the state of the little book",
+      "summary": "America and the rest of the world, in brief. Facts only; the dry turn is at the end, where it belongs.",
+      "writer": "Aunt Sally",
+      "writerNote": "Backyard News Network"
+    },
+    {
+      "slug": "back-at-the-backyard",
+      "letter": "G",
+      "title": "Meanwhile, back at the Backyard",
+      "tag": "Rivalries, callbacks, and the state of the little book",
+      "kicker": "Rivalries, callbacks, and the state of the little book",
       "headline": "Not gloating: a running total",
-      "summary": "Jerry B's third statement, Paco's smallest letters, the Shopping List's five drawers, forty-one tins, and the pub ledger." },
-    { "slug": "coming-round-the-back", "letter": "H", "title": "Coming round the back", "tag": "On the station, on YouTube, and what's next", "kicker": "On the station, on YouTube, and what's next",
+      "summary": "Jerry B's third statement, Paco's smallest letters, the Shopping List's five drawers, forty-one tins, and the pub ledger.",
+      "writer": "Deacon \"Low Beam\" Moss",
+      "writerNote": "diary"
+    },
+    {
+      "slug": "coming-round-the-back",
+      "letter": "H",
+      "title": "Coming round the back",
+      "tag": "On the station, on YouTube, and what's next",
+      "kicker": "On the station, on YouTube, and what's next",
       "headline": "On the station, on YouTube, and what's next",
-      "summary": "Only real destinations are listed. Where something is members-only, it says so. Nothing here has a date it hasn't earned." }
-  ]
+      "summary": "Only real destinations are listed. Where something is members-only, it says so. Nothing here has a date it hasn't earned.",
+      "writer": "Deacon \"Low Beam\" Moss",
+      "writerNote": "listings"
+    }
+  ],
+  "statusLabel": "Draft edition · awaiting editorial sign-off"
 }

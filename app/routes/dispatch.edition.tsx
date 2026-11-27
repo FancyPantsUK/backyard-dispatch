@@ -12,8 +12,8 @@ export function loader({ params }: Route.LoaderArgs) {
 
 export function meta({ params }: Route.MetaArgs) {
   const e = getEdition(params.edition);
-  if (!e) return [{ title: "Not this gate · The Backyard Dispatch" }];
-  return pageMeta({ title: `${e.title} · The Backyard Dispatch No. ${e.number}`, description: e.standfirst, path: `/dispatch/${e.number}`, image: e.ogImage, type: "article", published: e.date });
+  if (!e) return [{ title: "Not this gate | The Backyard Dispatch" }];
+  return pageMeta({ title: `${e.title} | The Backyard Dispatch No. ${e.number}`, description: e.standfirst, path: `/dispatch/${e.number}`, image: e.ogImage, type: "article", published: e.date });
 }
 
 export default function EditionRoute({ params }: Route.ComponentProps) {

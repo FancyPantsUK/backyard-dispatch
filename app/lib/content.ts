@@ -18,7 +18,7 @@ export type Hotspot = {
   weight?: number;        // 1 = Britain-scale emphasis
 };
 
-export type SectionMeta = { slug: string; letter: string; title: string; tag?: string; kicker?: string; byline?: string; summary?: string; headline?: string };
+export type SectionMeta = { slug: string; letter: string; title: string; tag?: string; kicker?: string; byline?: string; summary?: string; headline?: string; writer?: string; writerNote?: string };
 
 export type EditionMeta = {
   number: string;         // "001"
@@ -27,6 +27,7 @@ export type EditionMeta = {
   dateLabel: string;      // "Friday 27 November 2026"
   standfirst: string;
   status: "draft" | "published";
+  statusLabel?: string;
   heroImage: string;
   ogImage: string;
   numbers: { label: string; value: string; source: string }[];
