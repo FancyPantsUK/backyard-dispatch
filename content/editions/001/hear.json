@@ -156,8 +156,13 @@
  },
  "SB-001-01": {
   "programme": "talk-001",
-  "status": "unavailable",
-  "note": "Backyard Talk 001 has no listed public release in the Dispatch programme list."
+  "t": 2049,
+  "status": "verified",
+  "line": "S07-L044 (passage from S07-L043)",
+  "timeline_start": 2057.24,
+  "caption_onset": 2049.85,
+  "verified": "whisper.cpp transcript of the published r5 upload (dASn_jxlkrg, 3128.9 s) at 2040–2080 s: Wade's cue at +10 s, Paco's \"kabuki theater\" line at +17–26 s (27 Nov 2026)",
+  "note": "Passage starts with Wade asking Paco for Karsan's view (2049.85 s); Paco's relay begins 2057.24 s. Backyard Talk 001 is PUBLIC in the release ledger (r5)."
  },
  "SB-001-04": {
   "programme": "cobras-2026-11-20",
