@@ -58,7 +58,14 @@ git commit -m "Dispatch <NNN>: <title>"
 git push origin main
 ```
 
-Vercel builds from `main` (`vercel.json`: `npm run build`, output `build/client`). The deployment URL is reported back and checked in a browser before anyone is told about it. Never push, deploy or change a domain without that approval.
+Production is the Vercel project `backyard-dispatch` (team lances-projects), public URL https://backyard-dispatch.vercel.app. Until the Vercel GitHub integration is authorised for `FancyPantsUK/backyard-dispatch` (Project → Settings → Git in the Vercel dashboard), pushing to `main` does **not** deploy; deploy from the repository with the CLI:
+
+```sh
+npm run typecheck && npm run build
+vercel deploy --prod --scope lances-projects-fa42459e
+```
+
+Once Git is connected, every push to `main` builds and deploys automatically (`vercel.json`: `npm run build`, output `build/client`). Either way the deployment URL is checked in a browser (globe, edition, archive, a story page, a bad URL → 404) before anyone is told about it. Never deploy or change a domain without the owner's approval of that destination.
 
 ## 6. Corrections
 
