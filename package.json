@@ -1,0 +1,39 @@
+{
+  "name": "backyard-dispatch",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "The Backyard Dispatch \u2014 Markets Without the Manners. Backyard Radio's digital publication.",
+  "scripts": {
+    "dev": "react-router dev",
+    "build": "react-router build",
+    "preview": "vite preview --outDir build/client",
+    "typecheck": "react-router typegen && tsc --noEmit",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@mdx-js/react": "^3.1.1",
+    "@react-router/node": "^7.9.4",
+    "@react-three/drei": "^10.7.8",
+    "@react-three/fiber": "^9.7.0",
+    "isbot": "^5.1.31",
+    "react": "~19.2.8",
+    "react-dom": "~19.2.8",
+    "react-router": "^7.9.4",
+    "three": "^0.186.0"
+  },
+  "devDependencies": {
+    "@mdx-js/rollup": "^3.1.1",
+    "@react-router/dev": "^7.9.4",
+    "@types/node": "^22.19.0",
+    "@types/react": "^19.2.8",
+    "@types/react-dom": "^19.2.3",
+    "@types/three": "^0.186.0",
+    "remark-frontmatter": "^5.0.0",
+    "remark-mdx-frontmatter": "^5.2.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.12",
+    "vite-plugin-glsl": "^1.5.4",
+    "vite-tsconfig-paths": "^5.1.4"
+  }
+}
