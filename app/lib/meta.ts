@@ -3,7 +3,7 @@ export const SITE = { name: "The Backyard Dispatch", url: "https://backyard-disp
 /** Open Graph + Twitter cards for every page. `url` is finalised once the owner approves the deployment domain. */
 export function pageMeta({ title, description, path, image, type = "website", published }: { title: string; description: string; path: string; image?: string; type?: "website" | "article"; published?: string }) {
   const url = SITE.url + path;
-  const img = SITE.url + (image ?? "/brand/grtb_landscape.png");
+  const img = SITE.url + (image ?? "/brand/og-card.jpg");
   const out: Record<string, string>[] = [
     { title },
     { name: "description", content: description },

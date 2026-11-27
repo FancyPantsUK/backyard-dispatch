@@ -6,7 +6,7 @@
   "standfirst": "Three weeks ago, on Backyard Rants, five people who don't exist worked out what Christmas costs. This week the Office for National Statistics, Ofgem and the Bank of England did the same sums with better stationery. The answers rhyme.",
   "status": "draft",
   "heroImage": "/brand/mwtm_square.png",
-  "ogImage": "/brand/grtb_landscape.png",
+  "ogImage": "/brand/og-card.jpg",
   "numbers": [
     { "label": "UK CPI, year to Oct", "value": "3.6% (Sept 3.5%)", "source": "ONS, 18 Nov" },
     { "label": "Diesel", "value": "199.5p/l, record", "source": "ONS, 18 Nov" },
