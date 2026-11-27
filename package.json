@@ -6,7 +6,7 @@
   "description": "The Backyard Dispatch \u2014 Markets Without the Manners. Backyard Radio's digital publication.",
   "scripts": {
     "dev": "react-router dev",
-    "build": "react-router build",
+    "build": "react-router build && cp build/client/404/index.html build/client/404.html",
     "preview": "vite preview --outDir build/client",
     "typecheck": "react-router typegen && tsc --noEmit",
     "lint": "eslint ."

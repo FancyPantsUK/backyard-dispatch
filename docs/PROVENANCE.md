@@ -3,12 +3,12 @@
 Everything below was recovered read-only from the owner's existing work on 27 Nov 2026 and copied unchanged into this repository (adaptations are separate files that import these). Nothing in the source projects was modified.
 
 ## The original globe: "MIT Earth Compression" (MITBRAIN)
-- **Where it lives:** `~/Desktop/MITBRAIN` (package name `mit-earth-compression`; Vite 6, three 0.174, vite-plugin-glsl, lil-gui; Bruno Simon-style `Experience` architecture). No git remote on the folder.
-- **Deployed:** Vercel project `mit-compressed` in team "lance's projects" (`team_fSA45c7amV9ZSDudwlDnq9kz`), production https://mit-compressed.vercel.app (built 19 May 2026; `.vercel/project.json` in the folder links to it).
+- **Where it lives:** the owner's local MITBRAIN project (package name `mit-earth-compression`; Vite 6, three 0.174, vite-plugin-glsl, lil-gui; Bruno Simon-style `Experience` architecture). No git remote on the folder.
+- **Deployed:** Vercel project `mit-compressed` in team "lance's projects", production https://mit-compressed.vercel.app (built 19 May 2026).
 - **Earlier version on GitHub:** `FancyPantsUK/mit-compressed` (pushed 16 Apr 2026): a single-file `src/scene/EarthScene.js` plus `static/earth` — the predecessor of MITBRAIN's split architecture ("extracted from MIT Compressed stanceData.js for the new architecture").
 - **What it does:** a 2-unit sphere with a custom day/night/specular-clouds shader and a back-side atmosphere shell; lat/lng hotspot markers each made of a core orb, a glow shell and a spinning halo ring (three small ShaderMaterials, additive blending); raycast hover/click with a tooltip and focus card; idle rotation 0.1 rad/s braked to 0 when a point is focused; OrbitControls (no pan, 6–20 units), camera FOV 25 at (12, 5, 4).
 
-### Files reused verbatim (copied from `~/Desktop/MITBRAIN/src/shaders/`)
+### Files reused verbatim (copied from MITBRAIN `src/shaders/`)
 | This repo | Original | Role |
 |---|---|---|
 | `app/globe/recovered/shaders/earth.vert.glsl` | `earth/vertex.glsl` | model-space normal/position varyings |
@@ -26,12 +26,12 @@ Everything below was recovered read-only from the owner's existing work on 27 No
 - `InteractionManager.js` → hover tooltip + focus → story preview (the compression/HUD/presenter layers were specific to MIT and are not used).
 
 ### Textures (`public/earth/`)
-`day.jpg` (sha256 cd7712d3…), `night.jpg` (17a868f7…), `specularClouds.jpg` (46fdf4a8…) copied from `MITBRAIN/static/earth/`. These are the Three.js Journey "Earth shaders" lesson textures, which that lesson describes as Solar System Scope textures resized and merged. Solar System Scope textures are published under CC BY 4.0: the site must credit "Earth textures: Solar System Scope (CC BY 4.0), via Three.js Journey". **Owner to confirm this attribution is acceptable before public deployment; otherwise replace with NASA Blue Marble / Black Marble (public domain).**
+`day.jpg` (sha256 cd7712d3…), `night.jpg` (17a868f7…), `specularClouds.jpg` (46fdf4a8…) copied from MITBRAIN `static/earth/`. These are the Three.js Journey "Earth shaders" lesson textures, which that lesson describes as Solar System Scope textures resized and merged. Solar System Scope textures are published under CC BY 4.0: the site must credit "Earth textures: Solar System Scope (CC BY 4.0), via Three.js Journey". **Owner to confirm this attribution is acceptable before public deployment; otherwise replace with NASA Blue Marble / Black Marble (public domain).**
 
 ## Brand assets (`public/brand/`)
 - `mwtm_square.png`, `mwtm_portrait.png`: APPROVED FINAL (owner, 23 Oct 2026, `branding/final/markets-without-the-manners/`).
 - `grtb_landscape.png`, `grtb_square.png`: APPROVED FINAL (owner, 23 Oct 2026, `branding/final/get-round-the-back/`).
-- Palette sampled from the approved station board: brand red #ba1217, bright red #da181d, oxblood #770d0f, black #020101, ink #141314, off-white #d8d5d4 (`BRANDING_MISSION_001/palette/sampled_palette.json`).
+- Palette sampled from the approved station board: brand red #ba1217, bright red #da181d, oxblood #770d0f, black #020101, ink #141314, off-white #d8d5d4 (the station's sampled palette).
 - Approval of artwork is not publication authorisation (OPERATING_CONTRACT §6); the owner's go for this site covers their use here.
 
 ## Other Backyard React Three Fiber work consulted (not copied)

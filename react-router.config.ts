@@ -23,6 +23,6 @@ function editionPaths(): string[] {
 export default {
   ssr: false,
   async prerender() {
-    return ["/", "/dispatch", "/dispatch/archive", "/about", ...editionPaths()];
+    return ["/", "/dispatch", "/dispatch/archive", "/about", "/404", ...editionPaths()];
   },
 } satisfies Config;
