@@ -319,3 +319,12 @@ img.mark{object-fit:cover}
   .story-nav .next{text-align:left}
   .sec{padding:28px 0}
 }
+
+/* phone: let long values in the numbers table wrap; no horizontal overflow */
+@media (max-width: 600px){
+  .numbers td:last-child{white-space:normal}
+  .numbers{table-layout:fixed}
+  .numbers td:first-child{width:45%}
+  .t-meta,.c-meta{grid-template-columns:1fr}
+  .wrap{overflow-x:clip}
+}
