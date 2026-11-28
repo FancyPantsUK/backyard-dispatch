@@ -331,3 +331,8 @@ img.mark{object-fit:cover}
 
 .hear.episode{color:var(--text-dim)}
 .hear.episode:hover{color:var(--paper)}
+
+/* Listen live (link to the station's existing public player) */
+.nav a.listen-live{color:#fff;background:var(--red-bright);padding:4px 10px;border-radius:2px;font-weight:700}
+.nav a.listen-live:hover{background:var(--red);color:#fff}
+.listen-live-cta{margin:.6em 0 1.2em}

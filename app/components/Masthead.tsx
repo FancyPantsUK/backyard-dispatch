@@ -1,5 +1,6 @@
 import { NavLink, Link } from "react-router";
 import { getLatestEdition } from "~/lib/content";
+import { SITE } from "~/lib/meta";
 
 export function Masthead() {
   const latest = getLatestEdition();
@@ -25,6 +26,7 @@ export function Masthead() {
           <NavLink to={`/stories/${latest.number}-thesis-tracker`}>Thesis tracker</NavLink>
           <NavLink to={`/stories/${latest.number}-scoreboard`}>Scoreboard</NavLink>
           <NavLink to="/about">About</NavLink>
+          <a className="listen-live" href={SITE.livePlayer} target="_blank" rel="noopener">Listen live <span aria-hidden="true">↗</span></a>
         </div>
       </nav>
     </header>

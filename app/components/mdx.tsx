@@ -17,6 +17,7 @@ import type { ReactNode } from "react";
 import { castFor } from "~/lib/cast";
 import { programme, youtubeAt, mmss } from "~/lib/programmes";
 import { hearMark } from "~/lib/content";
+import { SITE } from "~/lib/meta";
 
 /* ---------- character marks ---------- */
 export function Mark({ who, size = "m" }: { who: string; size?: "s" | "m" | "l" }) {
@@ -168,4 +169,9 @@ export function Figure({ src, alt, caption, credit, width, height }: { src: stri
   return (<figure className="fig"><img src={src} alt={alt} width={width} height={height} loading="lazy" />{caption || credit ? <figcaption>{caption}{credit ? <span className="credit"> {credit}</span> : null}</figcaption> : null}</figure>);
 }
 
-export const mdxComponents = { Mark, Byline, Hear, Verified, Panel, Pull, Thesis, Said, Since, T, Next, Verdict, Tracker, Card, Row, Scoreboard, Call, Entry, Briefs, Brief, Listings, Listing, Numbers, Note, Cols, Cols3, Col, Figure };
+/** Link to Backyard Radio's existing public live player (no player or stream of our own). */
+export function ListenLive() {
+  return <p className="listen-live-cta"><a className="btn" href={SITE.livePlayer} target="_blank" rel="noopener">Listen live to Backyard Radio ↗</a></p>;
+}
+
+export const mdxComponents = { ListenLive, Mark, Byline, Hear, Verified, Panel, Pull, Thesis, Said, Since, T, Next, Verdict, Tracker, Card, Row, Scoreboard, Call, Entry, Briefs, Brief, Listings, Listing, Numbers, Note, Cols, Cols3, Col, Figure };

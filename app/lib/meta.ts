@@ -7,6 +7,8 @@ export const SITE = {
   homeDescription: "Money, power, culture and real life — reported from the Backyard with sharp opinions, familiar faces and absolutely no guarantee of good behaviour.",
   ogImage: "/brand/og-card.jpg",
   ogImageAlt: "Get Round the Back. The Backyard Dispatch, from Backyard Radio.",
+  /** Backyard Radio's existing public live player (the station edge). Dispatch only links to it. */
+  livePlayer: "https://2-31-125-83.sslip.io/player",
 };
 
 /**
